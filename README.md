@@ -1,4 +1,4 @@
-# tis
+# tis-publications
 
 Shared root namespace for the Tool Interface Standard Committee's documents.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/tis", branch: "main")`
-- `.product(name: "TIS", package: "tis")`
+- `.package(url: "https://github.com/rule-codes/tis-publications", branch: "main")`
+- `.product(name: "TIS", package: "tis-publications")`
 
 ## Products
 
